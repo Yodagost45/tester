@@ -1,0 +1,8 @@
+{
+  "name": "tester",
+  "description": "A plugin to create unit tests and evaluate tests",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jonathan Hall"
+  }
+}
